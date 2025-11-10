@@ -1,7 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- 
 fileFormatVersion: 2
 guid: 2cda990e2423bbf4892e6590ba056729
 DefaultImporter:
+  # External objects referenced by this asset
   externalObjects: {}
+  # Custom user data (optional)
   userData: 
+  # Name of the asset bundle this asset belongs to (optional)
   assetBundleName: 
-  assetBundleVariant: 
+  # Variant of the asset bundle (optional)
+  assetBundleVariant:
